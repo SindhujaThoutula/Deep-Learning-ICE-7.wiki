@@ -1,8 +1,8 @@
-### **DEEP LEARNING** 
+# **DEEP LEARNING** 
 
 ## **IN CLASS PROGRAMMING - 7** 
 
-# **NAME : SINDHUJA THOUTULA**
+### **NAME : SINDHUJA THOUTULA**
 
-# **CLASS ID : "48"**
+### **CLASS ID : "48"**
 .
