@@ -7,7 +7,7 @@
 ### **CLASS ID : "48"**
 
 ### **TASK :**
-.
+
 **1. Program a new simple version game for CartPole without considering DQN**
 
 **CODE SCREENSHOTS :**
