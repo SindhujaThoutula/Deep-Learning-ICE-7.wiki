@@ -48,9 +48,9 @@ The changes are made in the following line- which uses the sample action space f
 
 Here few changes are made in the source code through which the above output can be obtained.
 
-**env = gym.make('MountainCar-v0')** 
-
 The changes are made in the following line- which will run the program with game "MountainCar-v0".
+
+**env = gym.make('MountainCar-v0')**
 
 **SOURCE CODE :**
 
